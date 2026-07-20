@@ -4,5 +4,29 @@
     "type": "command",
     "command": "node .claude/statusline.js",
     "padding": 0
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/scripts/claude-session-start.ps1",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/scripts/claude-prompt-log.ps1",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }
