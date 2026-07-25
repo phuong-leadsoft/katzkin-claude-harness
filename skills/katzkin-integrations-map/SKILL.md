@@ -184,3 +184,4 @@ MainShell also has a Salesforce completion path that updates the CRM record afte
 - `dk-po` — DK integration details
 - `katzkin-salesforce-sync` — SF sync specifics
 - `katzkin-shipping` — shipping flow
+- `katzkin-salesforce-sms-automation` — 5-Month Promotion SMS batch (stale Lead/Opp re-engagement via 360 SMS)
